@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <link rel="icon" href="favicon.ico">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f10f93; /* Warna latar belakang */
+    }
+    nav {
+      margin-bottom: 20px;
+      background-color: #090307; /* Warna navigasi */
+      padding: 10px;
+      border-radius: 6px;
+    }
+    nav a {
+      color: rgb(246, 9, 135);
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 5px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    form {
+      max-width: 400px;
+      margin: auto;
+      background-color: rgb(205, 6, 109); /* Warna kotak form */
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(2, 1, 1, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    input, textarea {
+      padding: 8px;
+      border: 1px solid #d7058a;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    input:focus, textarea:focus {
+      border-color: #cc0a6f; /* Warna garis saat aktif */
+      outline: none;
+    }
+    button {
+      background-color: #d7068b; /* Warna tombol */
+      color: white;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #d2098c; /* Warna tombol saat hover */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigasi -->
+  <nav>
+    <a href="myHoliday.html">My Holiday</a> |
+    <a href="about.html">About Page</a> |
+    <a href="index.html">Home Page</a>
+  </nav>
+
+  <h1 style="text-align:center; color:#010308;">Formulir Registrasi</h1>
+
+  <form>
+    <label>Nama Lengkap:</label>
+    <input type="text" placeholder="Masukkan Nama Lengkap">
+
+    <label>Tanggal Lahir:</label>
+    <input type="date">
+
+    <label>Nomor Telepon:</label>
+    <input type="tel" placeholder="Contoh: 0812xxxxxxx">
+
+    <label>Email:</label>
+    <input type="email" placeholder="Masukkan Email">
+
+    <label>Alamat:</label>
+    <textarea placeholder="Masukkan Alamat Lengkap"></textarea>
+
+    <label>Kota:</label>
+    <input type="text" placeholder="Masukkan Kota">
+
+    <label>Kode Pos:</label>
+    <input type="number" placeholder="Masukkan Kode Pos">
+
+    <button type="submit">Kirim</button>
+  </form>
+
+
+</body>
+</html>
